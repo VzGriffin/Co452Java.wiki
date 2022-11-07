@@ -14,3 +14,5 @@ https://drive.google.com/file/d/1OAn7eUj_J1v0MC54lO-sRetYnmkjT5Xq/view?usp=shari
 This Image shows the code working with removal of Song 6 B.O.T.A
 https://drive.google.com/file/d/1N6TwS_vsijau1vVYDrgoVwkWnBjwasI7/view?usp=share_link
 
+Evaluation: 
+In my Personal opinion this project went well but could have gone better. I started off the project having an idea on what and how to write the code necessary to Compleat the task but as the day carried on, I realised I wasn't sure on how to execute all the code 
